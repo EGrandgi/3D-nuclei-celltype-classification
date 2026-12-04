@@ -60,7 +60,7 @@ We trained 3D CNNs to evaluate whether 3D nuclear morphology alone (DAPI stainin
 
 
 ### ⏳ Code Release
-⚠️ The codebase is currently being refactored and cleaned for open-source release. Complete scripts for data processing, 3D models training, and evaluation will be published shortly, along with documentation.
+⚠️ The codebase is currently being refactored and cleaned for open-source release. Complete Python scripts for data processing, 3D models training, and evaluation will be published shortly, along with documentation.
 
 
 ### 📕 More Information
